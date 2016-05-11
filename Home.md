@@ -1,7 +1,7 @@
 Netduino Sensors
 
 Willkommen.
-Hier entsteht eine kleine Sammlung an Klassen für die Verwendung von Sensoren, die über die I²C eingelesen werden können.
+Hier entsteht eine kleine Sammlung an Klassen für die Verwendung von Sensoren, die über die I²C Schnittstelle eingelesen werden können.
 
 Sensor: MPU6050
 Register Einstellungen:
