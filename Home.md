@@ -1,5 +1,3 @@
-HINWEIS: Noch nicht fertig. Derzeitig arbeite ich an den einzelnen Registern.
-
 # Netduino Sensors
 
 Willkommen.
